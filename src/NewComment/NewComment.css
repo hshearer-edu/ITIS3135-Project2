@@ -1,0 +1,30 @@
+.comment-box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  background-color: var(--clr-neutral);
+  padding: 1.5rem;
+  border-radius: 4px;
+  border: 1px solid var(--clr-accent);
+}
+
+.comment-box textarea {
+  padding: 0.5rem;
+  border: none;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.comment-box button {
+  align-self: flex-start;
+  padding: 0.4rem 1.5rem;
+  background-color: var(--clr-neutral);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input:focus {
+    outline: 2px solid var(--clr-accent);
+}

@@ -1,0 +1,7 @@
+.header {
+  padding: 1rem;
+  text-align: center;
+  background-color: var(--clr-primary);
+  color: var(--clr-neutral75);
+  border-bottom: 2px solid var(--clr-accent);
+}

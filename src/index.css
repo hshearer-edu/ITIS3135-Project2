@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Roboto:wght@400;500;700&display=swap');
+
+:root {
+  --clr-primary: hsl(210, 30%, 18%);
+  --clr-secondary: hsl(210, 20%, 92%);
+  --clr-accent: hsl(32, 65%, 55%);
+  --clr-neutral: hsl(210, 20%, 90%);
+  --clr-neutral75: hsla(210, 15%, 99%, 0.98);
+  --clr-black: hsl(210, 25%, 8%);
+  --clr-black75: hsla(210, 25%, 8%, 0.75);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto", Arial, sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: "Fira Code", Courier, monospace;
+}
+
+body {
+  line-height: 1.5;
+  background-color: var(--clr-neutral);
+  color: var(--clr-black75);
+}
+
+.app, .home {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}

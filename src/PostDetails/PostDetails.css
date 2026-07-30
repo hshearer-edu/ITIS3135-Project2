@@ -1,0 +1,7 @@
+.postDetails {
+  display: flex;
+  flex-direction: column;
+  margin: 2rem auto;
+  max-width: 1000px;
+  width: 100%;
+}
